@@ -1,0 +1,8 @@
+.hero {
+  background: linear-gradient(90deg, #3E6990, #AABD8C);
+  height: 60vh;
+}
+
+.card-title {
+  color: #3E6990;
+}

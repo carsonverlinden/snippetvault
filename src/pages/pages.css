@@ -1,0 +1,85 @@
+.page-container {
+  min-height: calc(100vh - 140px);
+  padding: 3rem 0;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.page-container h1 { animation: slideInFromTop 0.6s ease-out; }
+
+.page-container .lead,
+.page-container p { animation: fadeIn 0.8s ease-out; }
+
+.page-container .btn { animation: slideInFromBottom 0.8s ease-out; }
+
+.page-container .card {
+  animation: fadeInScale 0.6s ease-out;
+  animation-fill-mode: backwards;
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+}
+
+.page-container .card:hover { transform: translateY(-3px); transition: transform 0.25s ease; }
+
+.page-container .card:nth-child(1) { animation-delay: 0.1s; }
+.page-container .card:nth-child(2) { animation-delay: 0.2s; }
+.page-container .card:nth-child(3) { animation-delay: 0.3s; }
+
+.btn { border-radius: 999px; padding: 0.6rem 1.2rem; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0,0,0,0.18); }
+
+@keyframes slideInFromTop {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInFromBottom {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+form { animation: fadeIn 0.8s ease-out; }
+
+.footer-social a {
+  color: #0b3da3;            /* high-contrast blue for light mode */
+  font-weight: 600;
+  text-decoration: underline;
+  margin-right: 12px;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.4); /* improves readability on light hues */
+}
+
+.footer-social a:hover {
+  color: #062b78;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* Dark mode override for better contrast on dark gradients */
+.app.dark-mode .footer-social a {
+  color: #ffd07b;            /* warm accent for dark mode */
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+
+.app.dark-mode .footer-social a:hover {
+  color: #ffbf47;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Keep icon spacing tidy */
+.footer-social a svg { margin-right: 6px; vertical-align: middle; }
+
+.list-group-item {
+  background: transparent;
+  border: 0;
+  padding-left: 0;
+}
